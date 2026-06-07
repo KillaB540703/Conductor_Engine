@@ -1,0 +1,22 @@
+{
+  "SYSTEM_ID": "Conductor_Engine",
+  "TIER": "3",
+  "STATUS": "FINISHED",
+  "SOVEREIGN": true,
+  "CORE_FUNCTION": "Orchestrates multi-system workflows and chained operations.",
+  "CLI_HOOK": "run --conductor --flow <workflow>",
+  "DEPENDENCIES": "Hermes_Relay, Oversight_Engine",
+  "INPUT_SCHEMA": "defined_per_run",
+  "OUTPUT_PATH": "./output/",
+  "OUTPUT_FORMAT": "JSONL",
+  "HARNESS": {
+    "ISOLATION": true,
+    "MERGE_ALLOWED": false,
+    "READ_OTHERS_OUTPUT": true,
+    "WRITE_OTHERS_OUTPUT": false,
+    "DRIFT_GUARD": true
+  },
+  "AUTHOR": "KillaB540703",
+  "STUDIO": "Consuming Fire Studio",
+  "GITHUB_REPO": "https://github.com/KillaB540703/Conductor_Engine"
+}
